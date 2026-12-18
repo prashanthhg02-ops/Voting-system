@@ -1,0 +1,288 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", sans-serif;
+  color: #20233a;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+.page {
+  width: min(100% - 40px, 760px);
+  margin: 0 auto;
+  padding: 28px 0 42px;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 11px;
+  color: #fff;
+  background: #635bdb;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.header-note {
+  color: #898da1;
+  font-size: 13px;
+}
+
+.intro {
+  padding: 74px 0 34px;
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  color: #635bdb;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+h1 {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  font-size: clamp(32px, 6vw, 48px);
+  font-weight: 700;
+  letter-spacing: -2.2px;
+  line-height: 1.15;
+}
+
+h1 span {
+  color: #635bdb;
+}
+
+.intro-copy {
+  margin: 16px 0 0;
+  color: #777b91;
+  font-size: 15px;
+}
+
+.poll-list {
+  display: grid;
+  gap: 18px;
+}
+
+.poll-card {
+  padding: 27px 30px 24px;
+  border: 1px solid #e8eaf2;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 26px rgb(34 39 76 / 4%);
+}
+
+.card-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.status-tag {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status-open {
+  color: #278460;
+  background: #eaf7f1;
+}
+
+.status-closed {
+  color: #777b91;
+  background: #f0f1f5;
+}
+
+.vote-count {
+  color: #8b8ea0;
+  font-size: 12px;
+}
+
+.poll-question {
+  margin: 20px 0 18px;
+  font-family: "Manrope", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.vote-form {
+  display: grid;
+  gap: 10px;
+}
+
+.option {
+  position: relative;
+  display: flex;
+  min-height: 52px;
+  align-items: center;
+  gap: 12px;
+  overflow: hidden;
+  padding: 0 15px;
+  border: 1px solid #e7e8f0;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-color 140ms ease, background 140ms ease;
+}
+
+.option:has(input:checked) {
+  border-color: #756fe1;
+  background: #fafaff;
+}
+
+.option input {
+  width: 16px;
+  height: 16px;
+  accent-color: #635bdb;
+}
+
+.option-name,
+.option-result-value {
+  position: relative;
+  z-index: 1;
+  font-size: 14px;
+}
+
+.option-result-value {
+  margin-left: auto;
+  color: #646982;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.option-result {
+  cursor: default;
+}
+
+.option-result input {
+  visibility: hidden;
+}
+
+.result-bar {
+  position: absolute;
+  inset: 0 auto 0 0;
+  z-index: 0;
+  border-radius: inherit;
+  background: #f1f0ff;
+}
+
+.action-row {
+  display: flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 7px;
+}
+
+.form-message {
+  margin: 0;
+  color: #72768c;
+  font-size: 12px;
+}
+
+.vote-button {
+  min-height: 43px;
+  margin-left: auto;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 9px;
+  color: #fff;
+  background: #635bdb;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 140ms ease, transform 140ms ease;
+}
+
+.vote-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: #554dc8;
+}
+
+.vote-button:disabled {
+  background: #aaa7d9;
+  cursor: default;
+}
+
+.results-note {
+  margin: 13px 0 0;
+  color: #777b91;
+  font-size: 12px;
+}
+
+.loading,
+.empty-state {
+  padding: 20px;
+  color: #777b91;
+  text-align: center;
+}
+
+.message-error {
+  color: #b63c48;
+}
+
+.footer-note {
+  margin: 22px 0 0;
+  color: #9a9daf;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .page {
+    width: min(100% - 28px, 760px);
+    padding-top: 20px;
+  }
+
+  .intro {
+    padding: 60px 0 28px;
+  }
+
+  .poll-card {
+    padding: 22px 18px;
+  }
+
+  .header-note {
+    font-size: 12px;
+  }
+
+  .poll-question {
+    font-size: 20px;
+  }
+}
